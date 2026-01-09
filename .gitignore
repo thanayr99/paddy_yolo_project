@@ -1,0 +1,24 @@
+# virtual environment
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# YOLO outputs
+runs/
+
+# IDE
+.idea/
+.vscode/
+
+# datasets (optional – usually large)
+data/
+
+# model weights
+*.pt
+*.pth
+
+# CSV outputs
+inference_results.csv
